@@ -1,0 +1,30 @@
+@model MiniAula.Web.Models.User
+
+@{
+    ViewData["Title"] = "Mi perfil";
+}
+
+<div class="container py-4">
+    <h4 class="mb-3">Mi perfil</h4>
+
+    <div class="card border-0 shadow-sm" style="max-width: 520px;">
+        <div class="card-body">
+            <div class="mb-3">
+                <label class="form-label">Nombre</label>
+                <input class="form-control" value="@Model.Nombre" readonly />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Correo</label>
+                <input class="form-control" value="@Model.Email" readonly />
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Rol</label>
+                <input class="form-control" value="@Model.Rol" readonly />
+            </div>
+
+            <div class="small text-muted">
+                Si deseas cambiar tus datos, comunícate con el administrador del sistema.
+            </div>
+        </div>
+    </div>
+</div>

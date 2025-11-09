@@ -1,0 +1,31 @@
+@{
+    var curso = ViewBag.Curso as MiniAula.Web.Models.Course;
+    var alumnos = ViewBag.Alumnos as List<MiniAula.Web.Models.User> ?? new();
+    ViewData["Title"] = "Agregar alumno";
+}
+
+<div class="container py-4">
+    <h4 class="mb-1">Agregar alumno — @curso?.Nombre</h4>
+    <p class="text-muted mb-3">
+        Selecciona un alumno para matricularlo en este curso.
+    </p>
+
+    <form asp-action="Agregar" method="post">
+        <input type="hidden" name="courseId" value="@curso!.Id" />
+
+        <div class="mb-3">
+            <label class="form-label">Alumno</label>
+            <select name="userId" class="form-select" required>
+                <option value="">-- Selecciona un alumno --</option>
+                @foreach (var a in alumnos)
+                {
+                    <option value="@a.Id">@a.Nombre (@a.Email)</option>
+                }
+            </select>
+        </div>
+
+        <button class="btn btn-success" type="submit">Matricular</button>
+        <a asp-action="Index" asp-route-courseId="@curso!.Id"
+           class="btn btn-outline-secondary ms-2">Cancelar</a>
+    </form>
+</div>

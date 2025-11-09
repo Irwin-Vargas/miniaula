@@ -1,0 +1,36 @@
+@model MiniAula.Web.Models.Submission
+@{
+    var tarea = ViewBag.Tarea as MiniAula.Web.Models.Assignment;
+    ViewData["Title"] = "Entregar tarea";
+}
+
+<div class="container py-4">
+    <h4 class="mb-1">Entregar tarea</h4>
+    <p class="text-muted mb-3">
+        Curso: <strong>@tarea?.Course?.Nombre</strong><br />
+        Tarea: <strong>@tarea?.Titulo</strong><br />
+        Entrega: @tarea?.FechaEntrega.ToLocalTime().ToString("dd/MM/yyyy HH:mm")
+    </p>
+
+    <form asp-action="Entregar" method="post">
+        <input type="hidden" name="id" value="@Model.AssignmentId" />
+
+        <div class="mb-3">
+            <label class="form-label">Contenido de la entrega</label>
+            <textarea name="contenido" class="form-control" rows="6" required>@Model.Contenido</textarea>
+            <div class="form-text">
+                Puedes escribir la respuesta, enlace a archivo (Drive, etc.) o cualquier detalle de tu entrega.
+            </div>
+        </div>
+
+        <button class="btn btn-success" type="submit">Guardar entrega</button>
+        <a asp-action="Index" class="btn btn-outline-secondary ms-2">Volver</a>
+    </form>
+
+    @if (Model.Id != 0)
+    {
+        <div class="alert alert-info mt-3">
+            Última entrega enviada: @Model.EnviadoEn.ToLocalTime().ToString("dd/MM/yyyy HH:mm")
+        </div>
+    }
+</div>

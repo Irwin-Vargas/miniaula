@@ -1,0 +1,147 @@
+@model IEnumerable<MiniAula.Web.Models.Assignment>
+@using System.Security.Claims
+
+@{
+    ViewData["Title"] = "Tareas";
+    var role = User.FindFirst(ClaimTypes.Role)?.Value ?? "";
+    var entregadas = ViewBag.Entregadas as HashSet<int> ?? new HashSet<int>();
+}
+
+<div class="container py-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <div>
+            <h4 class="mb-0">Tareas</h4>
+            <small class="text-muted">Visualiza tus tareas por curso.</small>
+        </div>
+        @if (role == "admin" || role == "docente")
+        {
+            <a class="btn btn-primary" asp-action="Crear">Nueva tarea</a>
+        }
+    </div>
+
+    @* Filtro visual por estado (solo para alumnos) *@
+    @if (role == "estudiante")
+    {
+        <div class="mb-3">
+            <label class="form-label small">Filtrar por estado</label>
+            <select id="filtroEstado" class="form-select form-select-sm" style="max-width:240px;">
+                <option value="todos">Todas las tareas</option>
+                <option value="pendiente">Solo pendientes</option>
+                <option value="entregada">Solo entregadas</option>
+            </select>
+        </div>
+    }
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+            No hay tareas disponibles.
+        </div>
+    }
+    else
+    {
+        <div class="row g-3" id="gridTareas">
+            @foreach (var t in Model)
+            {
+                bool yaEntregada = entregadas.Contains(t.Id);
+
+                // Semáforo por fecha de entrega
+                var horasRestantes = (t.FechaEntrega - DateTime.UtcNow).TotalHours;
+                string estadoTiempo;
+                string claseTiempo;
+
+                if (horasRestantes >= 48)
+                {
+                    estadoTiempo = "A tiempo";
+                    claseTiempo = "bg-success";
+                }
+                else if (horasRestantes >= 0)
+                {
+                    estadoTiempo = "Por vencer";
+                    claseTiempo = "bg-warning text-dark";
+                }
+                else
+                {
+                    estadoTiempo = "Vencida";
+                    claseTiempo = "bg-danger";
+                }
+
+                <div class="col-sm-6 col-md-4 col-lg-3 tarea-item"
+                     data-estado="@(yaEntregada ? "entregada" : "pendiente")">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-body d-flex flex-column">
+                            <span class="badge bg-light text-dark border mb-2">
+                                @t.Course?.Nombre ?? "Sin curso"
+                            </span>
+
+                            <h5 class="card-title mb-2">@t.Titulo</h5>
+
+                            <p class="card-text small text-muted mb-2">
+                                <strong>Instrucciones: </strong>
+                                @if (!string.IsNullOrWhiteSpace(t.Descripcion))
+                                {
+                                    @t.Descripcion
+                                }
+                                else
+                                {
+                                    @:No se especificaron instrucciones.
+                                }
+                            </p>
+
+                            <p class="small mb-2">
+                                <strong>Entrega:</strong>
+                                @t.FechaEntrega.ToLocalTime().ToString("dd/MM/yyyy HH:mm")
+                            </p>
+
+                            <div class="d-flex gap-1 mb-2">
+                                <span class="badge @claseTiempo">@estadoTiempo</span>
+
+                                @if (role == "estudiante")
+                                {
+                                    <span class="badge @(yaEntregada ? "bg-success" : "bg-secondary")">
+                                        @(yaEntregada ? "Entregada" : "Pendiente")
+                                    </span>
+                                }
+                            </div>
+
+                            <div class="mt-auto d-flex justify-content-between align-items-center">
+                                @if (role == "estudiante")
+                                {
+                                    <a class="btn btn-sm btn-outline-primary"
+                                       asp-action="Entregar" asp-route-id="@t.Id">
+                                        @(yaEntregada ? "Ver / editar entrega" : "Entregar")
+                                    </a>
+                                }
+                                else
+                                {
+                                    <span class="small text-muted">
+                                        ID: @t.Id
+                                    </span>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <script>
+            const filtro = document.getElementById('filtroEstado');
+            const items = document.querySelectorAll('.tarea-item');
+
+            if (filtro) {
+                filtro.addEventListener('change', () => {
+                    const val = filtro.value;
+                    items.forEach(card => {
+                        const estado = card.getAttribute('data-estado'); // pendiente / entregada
+                        if (val === 'todos' || val === estado) {
+                            card.style.display = '';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            }
+        </script>
+    }
+</div>

@@ -1,0 +1,155 @@
+﻿@using System.Security.Claims
+
+@{
+    // Rol actual del usuario (admin, docente, estudiante o vacío si no está logueado)
+    var role = User.FindFirst(ClaimTypes.Role)?.Value ?? "";
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - MiniAula</title>
+
+    <!-- Bootstrap (usa tus librerías locales del template) -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/MiniAula.Web.styles.css" asp-append-version="true" />
+
+    <style>
+        body { background: #f6f7fb; }
+        .navbar-brand { font-weight: 700; letter-spacing: .3px; }
+        .nav-link { font-weight: 500; }
+        .badge-soft {
+            background: #eef2ff; color: #3b5bdb; border: 1px solid #e0e7ff;
+            font-weight: 600; padding: .35rem .6rem; border-radius: .6rem;
+        }
+        .footer { background: #ffffff; }
+        .page-container { min-height: calc(100vh - 120px); }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom shadow-sm">
+            <div class="container-fluid">
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
+                    MiniAula
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#topNav"
+                        aria-controls="topNav" aria-expanded="false" aria-label="Alternar navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div id="topNav" class="collapse navbar-collapse">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                        @* Dashboard solo para admin/docente *@
+                        @if (role == "admin" || role == "docente")
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Index">Dashboard</a>
+                            </li>
+                        }
+
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-controller="Cursos" asp-action="Index">Cursos</a>
+                        </li>
+
+                        @* Sesiones + Marcar asistencia solo admin/docente *@
+                        @if (role == "admin" || role == "docente")
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-area="" asp-controller="Sesiones" asp-action="Index">Sesiones</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-area="" asp-controller="Asistencia" asp-action="Marcar">Marcar asistencia</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" asp-area="" asp-controller="Asistencia" asp-action="Historial">
+                                    Historial asistencia
+                                </a>
+                            </li>
+                        }
+                        else if (role == "estudiante")
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link" asp-area="" asp-controller="Asistencia" asp-action="Historial">
+                                    Mis asistencias
+                                </a>
+                            </li>
+                        }
+
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-controller="Tareas" asp-action="Index">Tareas</a>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex align-items-center gap-2">
+                        <span class="badge-soft d-none d-md-inline">MVP</span>
+
+                        @if (User?.Identity?.IsAuthenticated ?? false)
+{
+    <a class="text-light small me-2 text-decoration-none"
+       asp-controller="Account" asp-action="Perfil">
+        @User.Identity!.Name (@role)
+    </a>
+    <a class="btn btn-outline-light btn-sm"
+       asp-controller="Account" asp-action="Logout">
+        Salir
+    </a>
+}
+
+                        else
+                        {
+                            <a class="btn btn-outline-light btn-sm"
+                               asp-controller="Account" asp-action="Login">
+                                Iniciar sesión
+                            </a>
+                        }
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container page-container py-4">
+        @* Mensajes flash (TempData["ok"], TempData["error"]) *@
+        @if (TempData["ok"] is string ok && !string.IsNullOrWhiteSpace(ok))
+        {
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+                @ok
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+            </div>
+        }
+        @if (TempData["error"] is string err && !string.IsNullOrWhiteSpace(err))
+        {
+            <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                @err
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+            </div>
+        }
+
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted py-3">
+        <div class="container d-flex justify-content-between">
+            <div>
+                &copy; 2025 - MiniAula
+            </div>
+            <div>
+                <a class="text-decoration-none me-3" asp-area="" asp-controller="Home" asp-action="Index">Inicio</a>
+                <a class="text-decoration-none" asp-area="" asp-controller="Home" asp-action="Privacy">Privacidad</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

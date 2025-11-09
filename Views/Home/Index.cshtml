@@ -1,0 +1,106 @@
+﻿@model MiniAula.Web.Models.DashboardViewModel
+
+<div class="container py-4">
+    <h4 class="mb-3">Bienvenido, @Model.NombreUsuario</h4>
+
+    @if (Model.Role == "docente")
+    {
+        <p class="text-muted">Resumen de tu actividad como docente.</p>
+
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body">
+                        <h6 class="text-muted">Cursos que dictas</h6>
+                        <h3 class="fw-bold">@Model.CursosDocente</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body">
+                        <h6 class="text-muted">Tareas activas</h6>
+                        <h3 class="fw-bold">@Model.TareasActivasDocente</h3>
+                        <div class="small text-muted">Con fecha de entrega futura.</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body">
+                        <h6 class="text-muted">Sesiones para hoy</h6>
+                        <h3 class="fw-bold">@Model.SesionesHoyDocente</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+    else if (Model.Role == "estudiante")
+    {
+        <p class="text-muted">Resumen de tu progreso como estudiante.</p>
+
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body">
+                        <h6 class="text-muted">Cursos matriculados</h6>
+                        <h3 class="fw-bold">@Model.CursosAlumno</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body">
+                        <h6 class="text-muted">Tareas pendientes</h6>
+                        <h3 class="fw-bold">@Model.TareasPendientesAlumno</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body">
+                        <h6 class="text-muted">% Asistencia general</h6>
+                        <h3 class="fw-bold">@Model.AsistenciaGeneralAlumno.ToString("0.0")%</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+    else if (Model.Role == "admin")
+    {
+        <p class="text-muted">Resumen general del sistema.</p>
+
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body">
+                        <h6 class="text-muted">Usuarios</h6>
+                        <h3 class="fw-bold">@Model.TotalUsuarios</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body">
+                        <h6 class="text-muted">Cursos</h6>
+                        <h3 class="fw-bold">@Model.TotalCursos</h3>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card border-0 shadow-sm">
+                    <div class="card-body">
+                        <h6 class="text-muted">Tareas</h6>
+                        <h3 class="fw-bold">@Model.TotalTareas</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-info">
+            Inicia sesión para ver tu panel personalizado.
+        </div>
+    }
+</div>

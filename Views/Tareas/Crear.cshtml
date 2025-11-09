@@ -1,0 +1,43 @@
+@model MiniAula.Web.Models.Assignment
+@{
+    ViewData["Title"] = "Nueva tarea";
+    var cursos = ViewBag.Cursos as List<MiniAula.Web.Models.Course> ?? new();
+}
+
+<div class="container py-4">
+  <h4 class="mb-3">Crear nueva tarea</h4>
+
+  <form asp-action="Crear" method="post">
+    <div class="mb-3">
+      <label class="form-label">Curso</label>
+      <select asp-for="CourseId" class="form-select" required>
+        <option value="">-- Selecciona un curso --</option>
+        @foreach (var c in cursos)
+        {
+            <option value="@c.Id">@c.Nombre (@(c.Docente?.Nombre ?? "Sin docente"))</option>
+        }
+      </select>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Título de la tarea</label>
+      <input asp-for="Titulo" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Instrucciones (¿qué debe hacer el alumno?)</label>
+      <textarea asp-for="Descripcion" class="form-control" rows="4"></textarea>
+      <div class="form-text">
+          Describe claramente lo que estás pidiendo: pasos, formato de entrega, enlace de recursos, etc.
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Fecha y hora de entrega</label>
+      <input asp-for="FechaEntrega" type="datetime-local" class="form-control" />
+    </div>
+
+    <button class="btn btn-success" type="submit">Guardar tarea</button>
+    <a asp-action="Index" class="btn btn-outline-secondary ms-2">Cancelar</a>
+  </form>
+</div>

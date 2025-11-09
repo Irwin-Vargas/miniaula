@@ -1,0 +1,61 @@
+@model IEnumerable<MiniAula.Web.Models.Enrollment>
+
+@{
+    var curso = ViewBag.Curso as MiniAula.Web.Models.Course;
+    ViewData["Title"] = "Alumnos del curso";
+}
+
+<div class="container py-4">
+    <h4 class="mb-1">Alumnos matriculados — @curso?.Nombre</h4>
+    <p class="text-muted mb-3">
+        Docente: @(curso?.Docente?.Nombre ?? "No asignado")
+    </p>
+
+    <div class="mb-3">
+        <a class="btn btn-sm btn-outline-secondary"
+           asp-controller="Cursos" asp-action="Index">Volver a cursos</a>
+
+        <a class="btn btn-sm btn-primary ms-2"
+           asp-action="Agregar" asp-route-courseId="@curso?.Id">
+            Agregar alumno
+        </a>
+    </div>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+            Aún no hay alumnos matriculados en este curso.
+        </div>
+    }
+    else
+    {
+        <table class="table table-hover align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th>Alumno</th>
+                    <th>Correo</th>
+                    <th style="width: 110px;"></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var m in Model)
+                {
+                    <tr>
+                        <td>@m.User?.Nombre</td>
+                        <td>@m.User?.Email</td>
+                        <td class="text-end">
+                            <form asp-action="Eliminar" method="post">
+                                <input type="hidden" name="id" value="@m.Id" />
+                                <input type="hidden" name="courseId" value="@curso!.Id" />
+                                <button class="btn btn-sm btn-outline-danger"
+                                        onclick="return confirm('¿Quitar a este alumno del curso?');">
+                                    Quitar
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</div>

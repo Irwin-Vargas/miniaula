@@ -1,0 +1,77 @@
+@model IEnumerable<MiniAula.Web.Models.Attendance>
+@using MiniAula.Web.Models
+@using System.Security.Claims
+
+@{
+    ViewData["Title"] = "Historial de asistencia";
+    var cursos = ViewBag.Cursos as List<Course> ?? new();
+    int? courseId = ViewBag.CourseId as int?;
+    string role = ViewBag.Role as string ?? "";
+}
+
+<div class="container py-4">
+    <h4 class="mb-3">
+        @(role == "estudiante" ? "Mis asistencias" : "Historial de asistencia")
+    </h4>
+
+    <form method="get" asp-action="Historial" class="row g-2 mb-3">
+        <div class="col-md-6">
+            <label class="form-label">Curso</label>
+            <select name="courseId" class="form-select" onchange="this.form.submit()">
+                <option value="">Todos los cursos</option>
+                @foreach (var c in cursos)
+                {
+                    <option value="@c.Id" selected="@(courseId == c.Id)">
+                        @c.Nombre
+                    </option>
+                }
+            </select>
+        </div>
+    </form>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info">
+            No hay registros de asistencia para el filtro seleccionado.
+        </div>
+    }
+    else
+    {
+        <table class="table table-hover align-middle">
+            <thead class="table-light">
+                <tr>
+                    <th>Fecha / Hora</th>
+                    <th>Curso</th>
+                    @if (role != "estudiante")
+                    {
+                        <th>Alumno</th>
+                    }
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var a in Model)
+                {
+                    <tr>
+                        <td>@a.Session!.FechaInicio.ToLocalTime().ToString("dd/MM/yyyy HH:mm")</td>
+                        <td>@a.Session!.Course?.Nombre</td>
+                        @if (role != "estudiante")
+                        {
+                            <td>@a.User?.Nombre (@a.User?.Email)</td>
+                        }
+                        <td>
+                            @if (a.Estado?.ToLower() == "asistio")
+                            {
+                                <span class="badge bg-success">Asistió</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-secondary">@a.Estado</span>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</div>

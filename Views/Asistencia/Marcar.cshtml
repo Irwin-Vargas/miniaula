@@ -1,0 +1,96 @@
+@model IEnumerable<MiniAula.Web.Models.Enrollment>
+@using MiniAula.Web.Models
+
+@{
+    ViewData["Title"] = "Marcar asistencia";
+    var sesiones = ViewBag.Sesiones as List<Session> ?? new();
+    var sesionActual = ViewBag.Sesion as Session;
+    int? sessionId = ViewBag.SessionId as int?;
+}
+
+<div class="container py-4">
+    <h4 class="mb-3">Marcar asistencia</h4>
+
+    <form method="get" asp-action="Marcar" class="row g-2 mb-3">
+        <div class="col-md-6">
+            <label class="form-label">Sesión</label>
+            <select name="sessionId" class="form-select" onchange="this.form.submit()">
+                <option value="">-- Selecciona una sesión --</option>
+                @foreach (var s in sesiones)
+                {
+                    <option value="@s.Id" selected="@(sessionId == s.Id)">
+                        @s.Course?.Nombre - @s.FechaInicio.ToLocalTime().ToString("dd/MM/yyyy HH:mm")
+                    </option>
+                }
+            </select>
+        </div>
+    </form>
+
+    @if (sessionId == null)
+    {
+        <div class="alert alert-info">
+            Elige una sesión para ver la lista de alumnos y marcar asistencia.
+        </div>
+    }
+    else if (!Model.Any())
+    {
+        <div class="alert alert-warning">
+            No hay alumnos matriculados en el curso de esta sesión.
+        </div>
+    }
+    else
+    {
+        <p class="text-muted">
+            Curso: <strong>@sesionActual?.Course?.Nombre</strong> ·
+            Fecha: @sesionActual?.FechaInicio.ToLocalTime().ToString("dd/MM/yyyy HH:mm")
+        </p>
+
+        <div class="mb-2">
+            <label class="form-label small">Buscar alumno (nombre o correo)</label>
+            <input id="filtroAlumnos" class="form-control form-control-sm" placeholder="Escribe parte del nombre o correo..." />
+        </div>
+
+        <table class="table table-hover align-middle" id="tablaAlumnos">
+            <thead class="table-light">
+                <tr>
+                    <th>Alumno</th>
+                    <th>Correo</th>
+                    <th style="width: 150px;">Acción</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var m in Model)
+                {
+                    <tr>
+                        <td>@m.User?.Nombre</td>
+                        <td>@m.User?.Email</td>
+                        <td>
+                            <form asp-action="Registrar" method="post" class="d-inline">
+                                <input type="hidden" name="sessionId" value="@sessionId" />
+                                <input type="hidden" name="userId" value="@m.UserId" />
+                                <button class="btn btn-sm btn-success" type="submit">
+                                    Marcar presente
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <script>
+            const inputFiltro = document.getElementById('filtroAlumnos');
+            const filas = document.querySelectorAll('#tablaAlumnos tbody tr');
+
+            if (inputFiltro) {
+                inputFiltro.addEventListener('input', () => {
+                    const q = inputFiltro.value.toLowerCase();
+                    filas.forEach(tr => {
+                        const txt = tr.innerText.toLowerCase();
+                        tr.style.display = txt.includes(q) ? '' : 'none';
+                    });
+                });
+            }
+        </script>
+    }
+</div>

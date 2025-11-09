@@ -1,0 +1,48 @@
+@{
+    ViewData["Title"] = "Iniciar sesión";
+}
+
+<div class="container py-5" style="max-width: 420px;">
+    <div class="card shadow-sm border-0">
+        <div class="card-body p-4">
+            <h4 class="mb-3 text-center">Iniciar sesión</h4>
+
+            <form asp-action="Login" method="post">
+                <input type="hidden" name="returnUrl" value="@ViewBag.ReturnUrl" />
+
+                <div class="mb-3">
+                    <label class="form-label">Correo</label>
+                    <input name="email" class="form-control" type="email" required />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Contraseña</label>
+                    <input name="password" class="form-control" type="password" required />
+                </div>
+
+                @if (!ViewData.ModelState.IsValid)
+                {
+                    <div class="alert alert-danger">
+                        @foreach (var err in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                        {
+                            <div>@err.ErrorMessage</div>
+                        }
+                    </div>
+                }
+
+                <button class="btn btn-primary w-100 mb-2" type="submit">Entrar</button>
+            </form>
+
+            <hr />
+            <div class="small text-center">
+                ¿No tienes cuenta? <a asp-action="Register">Regístrate aquí</a>
+            </div>
+
+            <div class="small text-muted mt-3">
+                <strong>Demo:</strong><br />
+                admin@miniaula.test / Admin123* (admin)<br />
+                docente@miniaula.test / Docente123* (docente)<br />
+                alumno@miniaula.test / Alumno123* (estudiante)
+            </div>
+        </div>
+    </div>
+</div>

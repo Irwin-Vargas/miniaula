@@ -1,0 +1,375 @@
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\appsettings.json
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\MiniAula.Web.staticwebassets.runtime.json
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\MiniAula.Web.staticwebassets.endpoints.json
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\MiniAula.Web.exe
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\MiniAula.Web.deps.json
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\MiniAula.Web.runtimeconfig.json
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\MiniAula.Web.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\MiniAula.Web.pdb
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\BCrypt.Net-Next.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Humanizer.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Npgsql.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.csproj.AssemblyReference.cache
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.AssemblyInfoInputs.cache
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.AssemblyInfo.cs
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.csproj.CoreCompileInputs.cache
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.RazorAssemblyInfo.cache
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.RazorAssemblyInfo.cs
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\scopedcss\bundle\MiniAula.Web.styles.css
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\scopedcss\projectbundle\MiniAula.Web.bundle.scp.css
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\o5p7akkz2e-b9sayid5wm.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\vfkxkdl547-61n19gt1b8.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\otcbn4u68z-xtxxf3hu2r.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\txs1saq4wc-bqjiyaj88i.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\zqezofler8-c2jlpeoesf.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\as5fefvx03-erw9l3u2r3.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\3bdv8sxq6e-aexeepp0ev.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\cz33y57okq-d7shbmvgxk.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\2pt9fdu0br-ausgxo2sd3.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\uu7guqfln0-k8d9w2qqmf.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\cjfti9xuea-cosvhxvwiu.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\f9ixyjug5x-ub07r2b239.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\ib23t10kmh-fvhpjtyr6v.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\othjgvpt7e-b7pk76d08c.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\23hep2vojs-fsbi9cje9m.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\1d0ypm0gtm-rzd6atqjts.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\ir5d9djuk1-ee0r1s7dh0.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\0z46k0l3py-dxx9fxp4il.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\pzkpiq8472-jd9uben2k1.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\mj6n6u6gfc-khv3u5hwcm.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\o1tog48m46-r4e9w2rdcm.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\cot4jrom1a-lcd1t2u6c8.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\wxjzyzzun7-c2oey78nd0.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\48g4jc5ipv-tdbxkamptv.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\13k0ap2m4o-j5mq2jizvt.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\ntcqdmlze0-06098lyss8.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\kd76k7t63i-nvvlpmu67g.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\nkm49t2v20-s35ty4nyc5.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\j4t7gwgkx9-pj5nd1wqec.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\e88fiza6my-46ein0sx1k.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\h8ck0oeqos-v0zj4ognzu.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\4unko163ck-37tfw0ft22.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\sgpz5fipih-hrwsygsryq.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\yvasx3r1ho-pk9g2wxc8p.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\c4290pk297-ft3s53vfgj.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\ax247puhr1-6cfz1n2cew.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\akghqs10m1-6pdc2jztkx.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\ei5vmwm1i1-493y06b0oq.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\udba5qtq2b-iovd86k7lj.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\pvaa4ge5b5-vr1egmr9el.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\dshcg935c5-kbrnm935zg.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\f6xv8m15mu-jj8uyg4cgr.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\6pxge9t2mi-y7v9cxd14o.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\vcv0b4x6qz-notf2xhcfb.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\y4bbcnfrcn-h1s4sie4z3.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\ecenz03oab-63fj8s7r0e.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\7z9wzkxzwj-0j3bgjxly4.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\yhgccxr8hb-47otxtyo56.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\9hcxlbpscm-4v8eqarkd7.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\r5vmqo3nx0-356vix0kms.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\kfhx1n1sia-83jwlth58m.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\csnsjz9nmy-mrlpezrjn3.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\kga6utcgr3-lzl9nlhx6b.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\zcleh2zeb5-ag7o75518u.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\6mmpq53c4l-x0q3zqp4vz.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\3zfp03k8vd-0i3buxo5is.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\75sguz9wzd-o1o13a6vjx.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\7nfmxerznt-ttgo8qnofa.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\gbd1uqzn5p-2z0ns9nrw6.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\837eux90fn-muycvpuwrr.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\mify84s2xv-87fc7y1x7t.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\e7363nvdg7-mlv21k5csn.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\5l2mloi261-lnjz4u8tvb.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\ieomtshunf-lnjz4u8tvb.gz
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\staticwebassets\msbuild.MiniAula.Web.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\staticwebassets\msbuild.MiniAula.Web.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\staticwebassets\msbuild.build.MiniAula.Web.props
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.MiniAula.Web.props
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.MiniAula.Web.props
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.F273EDF8.Up2Date
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\refint\MiniAula.Web.dll
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.pdb
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.genruntimeconfig.cache
+C:\Users\mathi\Downloads\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\ref\MiniAula.Web.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\appsettings.json
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\MiniAula.Web.staticwebassets.runtime.json
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\MiniAula.Web.staticwebassets.endpoints.json
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\MiniAula.Web.exe
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\MiniAula.Web.deps.json
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\MiniAula.Web.runtimeconfig.json
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\MiniAula.Web.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\MiniAula.Web.pdb
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\BCrypt.Net-Next.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Humanizer.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Npgsql.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.csproj.AssemblyReference.cache
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.AssemblyInfoInputs.cache
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.AssemblyInfo.cs
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.csproj.CoreCompileInputs.cache
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.RazorAssemblyInfo.cache
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.RazorAssemblyInfo.cs
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\scopedcss\bundle\MiniAula.Web.styles.css
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\scopedcss\projectbundle\MiniAula.Web.bundle.scp.css
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\o5p7akkz2e-b9sayid5wm.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\vfkxkdl547-61n19gt1b8.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\otcbn4u68z-xtxxf3hu2r.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\txs1saq4wc-bqjiyaj88i.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\zqezofler8-c2jlpeoesf.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\as5fefvx03-erw9l3u2r3.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\3bdv8sxq6e-aexeepp0ev.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\cz33y57okq-d7shbmvgxk.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\2pt9fdu0br-ausgxo2sd3.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\uu7guqfln0-k8d9w2qqmf.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\cjfti9xuea-cosvhxvwiu.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\f9ixyjug5x-ub07r2b239.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\ib23t10kmh-fvhpjtyr6v.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\othjgvpt7e-b7pk76d08c.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\23hep2vojs-fsbi9cje9m.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\1d0ypm0gtm-rzd6atqjts.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\ir5d9djuk1-ee0r1s7dh0.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\0z46k0l3py-dxx9fxp4il.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\pzkpiq8472-jd9uben2k1.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\mj6n6u6gfc-khv3u5hwcm.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\o1tog48m46-r4e9w2rdcm.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\cot4jrom1a-lcd1t2u6c8.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\wxjzyzzun7-c2oey78nd0.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\48g4jc5ipv-tdbxkamptv.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\13k0ap2m4o-j5mq2jizvt.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\ntcqdmlze0-06098lyss8.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\kd76k7t63i-nvvlpmu67g.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\nkm49t2v20-s35ty4nyc5.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\j4t7gwgkx9-pj5nd1wqec.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\e88fiza6my-46ein0sx1k.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\h8ck0oeqos-v0zj4ognzu.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\4unko163ck-37tfw0ft22.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\sgpz5fipih-hrwsygsryq.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\yvasx3r1ho-pk9g2wxc8p.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\c4290pk297-ft3s53vfgj.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\ax247puhr1-6cfz1n2cew.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\akghqs10m1-6pdc2jztkx.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\ei5vmwm1i1-493y06b0oq.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\udba5qtq2b-iovd86k7lj.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\pvaa4ge5b5-vr1egmr9el.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\dshcg935c5-kbrnm935zg.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\f6xv8m15mu-jj8uyg4cgr.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\6pxge9t2mi-y7v9cxd14o.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\vcv0b4x6qz-notf2xhcfb.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\y4bbcnfrcn-h1s4sie4z3.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\ecenz03oab-63fj8s7r0e.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\7z9wzkxzwj-0j3bgjxly4.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\yhgccxr8hb-47otxtyo56.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\9hcxlbpscm-4v8eqarkd7.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\r5vmqo3nx0-356vix0kms.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\kfhx1n1sia-83jwlth58m.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\csnsjz9nmy-mrlpezrjn3.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\kga6utcgr3-lzl9nlhx6b.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\zcleh2zeb5-ag7o75518u.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\6mmpq53c4l-x0q3zqp4vz.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\3zfp03k8vd-0i3buxo5is.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\75sguz9wzd-o1o13a6vjx.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\7nfmxerznt-ttgo8qnofa.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\gbd1uqzn5p-2z0ns9nrw6.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\837eux90fn-muycvpuwrr.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\mify84s2xv-87fc7y1x7t.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\e7363nvdg7-mlv21k5csn.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\5l2mloi261-lnjz4u8tvb.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\compressed\ieomtshunf-lnjz4u8tvb.gz
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.F273EDF8.Up2Date
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\refint\MiniAula.Web.dll
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.pdb
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\MiniAula.Web.genruntimeconfig.cache
+C:\Users\vilca\Downloads\practica Arquitec\practica Arquitec\MiniAula.Web\obj\Debug\net9.0\ref\MiniAula.Web.dll
